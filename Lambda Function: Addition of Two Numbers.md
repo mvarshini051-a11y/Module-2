@@ -8,9 +8,26 @@ To write a Python program that defines a **lambda function** which takes two arg
 2. Use a **lambda function** to define a function `f` that returns `a + b`.
 3. Call the function with the user inputs and print the result.
 
-## 🧾 Program
-Add code here
+```python
+# Program to add two numbers using a lambda function
+
+a = int(input("Enter the first number: "))
+b = int(input("Enter the second number: "))
+
+f = lambda a, b: a + b
+
+print(f(a, b))
+```
 
 ## Output
+```
+
+Enter the first number: 12
+Enter the second number: 8
+20
+```
 
 ## Result
+```
+Thus, the Python program to define a lambda function that takes two arguments and returns their sum was written and executed successfully, and the output was verified.
+```
